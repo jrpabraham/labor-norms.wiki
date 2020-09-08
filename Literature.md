@@ -1,0 +1,96 @@
+Literature on motivation, norms, and performance in the labor market
+
+### Incentives and Monitoring
+
+* Increased monitoring results in crowding out of performance when relationship between principal and agent is personal [(Frey, 1993)](https://doi.org/10.1111/j.1465-7295.1993.tb00897.x).
+
+* Social connections can drive behavior in the workplace: workers and managers internalize connections can drive behavior in the workplace: workers and managers internalize the effect of their effort on colleagues with whom they are socially connected. Moreover, social connections and monetary incentives interact, and the extent to which agents internalize the externality depends on the strength of monetary incentives (Bandiera et al. 2009).
+
+### Inequality and Wage Structures
+
+* Admin data from Uruguay social security panel can rank workers on ability by looking at intra-firm wage distributions. Worker-managed firms have a more compressed compensation structure than conventional firms, and high-ability members are more likely than other members to exit (Burdin 2016).
+
+* Workers are willing to accept wage cuts but not when it can be observed by other workers [(Breza et al. 2017)](https://events.berkeley.edu/documents/user_uploads/Scabs.pdf). 
+
+* Rural wages are rigid because workers perceive pay cuts to be unfair [(Breza et al. 2018)](https://6eafd482-a-574b6534-s-sites.googlegroups.com/a/supreetkaur.com/supreet-kaur/files/Kaur_WageRigidity.pdf?attachauth=ANoY7crQGrX4rTqonZEyoLOdIFk8w9Fz0KJvNgpzpHBsqxGNKQZAk8vbYsiMlijgs1Z3jCZSoNA56Mxk4S85q_84elfe9Ep4LV9SzQRPliRJRVA3g8ExRzowUg-ahbtfG_vUG_aP4cD3Keg_ZOigA6cTK3u0G7JrwjQxNPhAj99jwPYWOx5aGrN_jg1v_pSO9xvViGrNx90E0d8CY4TjfihidQRPz38_Zf1SvIdXMxOXGMh74ojbAnA%3D&attredirects=0).
+
+* Introduces a conformist agent who behaves fairly if they perceive a corresponding social norm (Sliwka 2007). Principals possess superior information about type distribution and those who choose to trust agents send a signal to conformists that most agents are moral.
+
+* Handbook chapter on social norms in the labor market (Zimmerman and Gorges 2020).
+
+* People find meaning in work (Cassar and Meier 2018).
+
+* First, we document large misperceptions among the employees about the salaries of their managers and smaller but still significant misperceptions of the salaries of their peers. Second, we show that these perceptions have a significant causal effect on the employees’ own behavior. When they find out that their managers earn more than they thought, employees work harder on average. We provide evidence that these effects are consistent with career-concerns models. In contrast, employees work less hard when they find out that their peers earn more. We conclude by discussing implications for pay inequality and pay transparency (Cullen and Perez-Truglia 2018).
+
+* We provide unique evidence of this phenomenon based on a field experiment with 755 employees at a multibillion-dollar corporation. We provide revealed-preference evidence that many employees are unwilling to reveal their salaries to coworkers and reluctant to ask coworkers about their salaries (Cullen and Perez-Truglia 2018).
+
+* When individuals are deciding where to live, they care about the position in the income distribution in their prospective location (Bottan and Perez-Truglia 2018).
+
+### Autonomy
+
+* Agents reduce performance in a principal-agent game when given a minimum performance rule and is perceived as a signal of distrust (Falk and Kosfeld 2006). When control is exogenously imposed there is no control aversion. With control, the agents' reciprocal inclination is lower in a gift-exchange game.
+* People are more likely to conform to policies (cooperation) when policy is chosen collectively, endogenously [(Dal Bo et al. 2010)](https://doi.org/10.1257/aer.100.5.2205).
+* Tests team production under no monitoring, central monitoring, and peer monitoring and workers prefer peer monitoring unless they cannot overcome the collective action problem (Grosse et al. 2011).
+* Responsibility attribution can be effectively shifted and, second, this can constitute a strong motive for the delegation of a decision right. (Bartling and Fischbacher 2012).
+* Principals retain control rights even when it is profitable to delegate (Fehr, Herz, and Wilkening 2013). Principals exhibit a disutility from being overruled by agents. Controlling parties overprovide effort without convergence to the equilibrium prediction. Cannot rule out ex post regret or ambiguity aversion.
+* People like to be agents. There is an intrinsic value to control rights [(Bartling et al. 2014)](https://doi.org/10.3982/ECTA11573). Takes the difference between an elicited value of delegation and elicited value of an investment as an incentive compatible measures of intrinsic value.
+* Our data confirm the prediction that optimal monitoring depends non-monotonically on the interest alignment between managers and workers. Managers also show some preferences for control that seem to be driven by loss aversion. We also find mild evidence for hidden benefits and costs of control. However, behavioral biases have only limited effects on organizational outcomes (Domingues-Martinez et al. 2014).
+* Agents overvalue the instrumental utility of their decision rights (Sloof and von Siemens 2016). Subjects pay to make an uninformed decision and they pay more if the illusion of control is stronger.
+* Individuals are willing to forego pay to be able to decide another's payoff (Pikulina and Tergiman 2017). Separately identify social preferences and procedural utility.
+
+### Moral Hazard and Adverse Selection
+
+* Groups of workers that voted to determine their compensation scheme provided significantly more effort than groups that had no say in how they would be compensated. This effect is robust to controls for the compensation scheme implemented, worker characteristics such as ability and gender, and possible sorting. (Mellizo et al. 2014).
+
+* When workers can vote on compensation schemes (piece rates vs. rank-ordering) output is seven to twelve percentage points higher (Mellizo et al. 2017).
+
+* Physicians reduce foot-dragging when they mutually assign cases compared to supervisor assignment (Chan 2016). Physicians in the same location have better information about each other and that, in the self-managed system, they use this information to assign patients.
+
+### Work Conditions
+
+* Anti-sweatshop campaigns on Indonesian firms led to larger wage increases and reduced investment, profits, and probability of closure for small firms. No effect on employment [(Harrison and Scorse, 2010)](http://www.aeaweb.org/articles.php?doi=10.1257/aer.100.1.247).
+
+* Intervention on Bangladeshi garment factories to privately enforce labor laws led to better physical safety and awareness with little cost in terms of efficiency. Largely driven by well-managed firms (Boudreau, 2020).
+
+* We document that migrants are in firms with higher wages but worse working conditions, but as their careers progress, they have higher mobility than locals as they move toward firms with better conditions. These facts are consistent with a model in which migrants are poorly informed about working conditions upon beginning work but learn more as they gain experience in the industry (Boudreau et al., 2020).
+
+### Unions
+
+* Recent empirical studies have mostly focused on estimating the union wage premium. Lots of early work by Hank Farber. Related question on what determines union objectives.
+
+* Mixed results on the threat of unionization on non-union wages [(Farber, 2005)](https://doi.org/10.1177/001979390505800302).
+
+* A handbook on the economics of unionization [(Barrows, 2017)](https://doi.org/10.4324/9781351299480). ARE article on unionization and inequality. [(Ahlquist, 2017)](https://doi.org/10.1146/annurev-polisci-051215-023225).
+
+* RD on close union elections with matched employee-employer data show unionization leads to exit of experienced, older workers and entry of new workers, reducing payroll and observed wages. [(Frandsen, 2014)](https://pdfs.semanticscholar.org/9b92/f326f4574c41a273dccfedbbb8ca13eb6e29.pdf?_ga=2.67894097.1515819699.1566227142-1389228601.1566227142).
+
+* New dataset on pre-1973 unionization estimates a significant union premium, negative selection into unions follows a u-curve, non-white workers are more likely to unionize, and unionization reduces inequality [(Farber et al., 2018)](https://www.nber.org/papers/w24587).
+
+* Structural analysis shows that labor market conflict led to the decline of the Rust Belt due to hold up [(Alder, Lagakos, and Ohanian, 2019)](https://www.dropbox.com/s/l6u35eopv57is7g/rust_belt_ALO.pdf?dl=0).
+
+* RD of right-to-work laws in the US shows that it reduces vote share of Democrats, voter turnout, and lower representation of working class in office [(Feigenbaum et al., 2019)](https://doi.org/10.3386/w24259).
+
+* A nationally representative US survey of employees show workers have a preference for union membership that entails collective bargaining, provision of social welfare, and board representation. There is only a weak relationship between party preference and union preference. [(Hertel-Fernandex)](https://gcgj.mit.edu/sites/default/files/imce/resource-uploads/Hertel-Fernandez%20et%20al%20Working%20Paper%20on%20US%20Worker%20Preferences%20for%20Labor%20Representation.pdf).
+
+* Political competition between union representatives in France increased union membership by around 8 percentage points and employers' trust in unions by 45 percent of a standard deviation. The reform also increased workers' trust in unions and the frequency of labor conflicts in manufacturing [(Askenazy and Breda, 2020)](https://ssrn.com/abstract=3596693).
+
+* Unions helped institutionalize norms of equity, reducing the dispersion of nonunion wages in highly unionized regions and industries [(Western and Rosenfeld, 2011)](https://doi.org/10.1177/0003122411414817).
+
+### Self-Control
+
+* Comparison of collective and individual commitment technologies for dynamically inconsistent agents. First, welfare is highest under either full centralization or laissez-faire. Second, introducing collective action only on consumption decisions yields no commitment. Last, individuals’ relative preferences for commitment may reverse depending on whether future consumption decisions are centralized or not (Lizzeri and Yariv 2017).
+* Individuals are neither patientnor consistent, group choices are both patient and highly consistent, and information exchange between participants helps groups converge to stable decisions (Denant-Boemont et al. 2017).
+
+### Handbooks and Reviews
+
+* Non-financial motivations to work (Ellingsen and Johanneson 2007).
+
+* Incomplete Contracts and the Internal Organization of Firms (Aghion, Bloom, and Van Reenen 2013).
+
+* Bonin, Jones, and Putterman (1993).
+
+* Endogenous Preferences: The Cultural Consequences of Markets and Other Economic Institutions (Bowles 1998)
+
+* Survey of kibbutzim as a case study for equal-sharing arrangements (Abramitzky 2011). Views arrangements as risk-sharing communities subject to incentive constraints, participation constraints, and free riding constraints. Discussed studies show that highly educated individuals are more likely to exit so members must make create lock in devices upon entry. Kibbutzim rely on screening mehcanisms because entrants tend be to low ability. Self-reported work ethic is lower in more equal kibbutz but more hours worked. Enforcement by social means is prevalent. Financial stress could induce less equal sharing. 
+
+* LMF entry in The New Palgrave Dictionary of Economics (Putterman 2016).
