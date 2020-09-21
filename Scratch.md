@@ -1,48 +1,27 @@
 ## Questions
 
-* How does collective bargaining affect the size of the informal sector? A study of labor market segmentation.
-
-* What explains the decline of unionization in the US? Since there remains a strong preference among workers for CB, these may be due to exogenous factors.
-
-* Using data on kibbutzim to investigate collective commitment devices for brain drain. 
-
 * Investigation of workplaces are important sources of risk sharing. 
 
-* When lock down mechanisms are present, human capital createsmore enticing outside options for high-skilled members. There could be distorted incentives to produce human capital since this cannot be collectivized.
+* Do workers care about pay inequality when due to gender? Can worker reciprocity help ameliorate gender-based pay inequality?
 
-* Knowing that fairness and reciprocal concerns are active among workers, how does this change how we think about firm organization?
+* Knowing that fairness and reciprocal concerns are active among workers, how does this change how we think about firm organization
 
-* When there are complementarities in production it is difficult to observe marginal productivity and allocation of reward. What's the right counterfactual? Presence and absence of independent effort or between two equilibria induced by an individual's action. The problem is that causality is unclear.
+* Semco: people value setting their own schedules and salaries increases productivity and explained by motivation. Does that mean delegating wage decision helps too? As in cooperatives? Preferences for autonomy directly affect how we understand cooperatives/unions.
 
-* Knowing that women respond differently to competition, how does worker-self management interact with gender dynamics?
+* Four broad classes of theories: altruism, peer-effects, reciprocity, delegation
 
-* How does worker control affet adoption of profitable technologies (Atkins)?
+* The literature so far tells us that social preferences and incentives are substitutes (Besley and Ghatak). Do firms behave in such a way? Field experiment with randomized signals about hiring candidate altruism. Test for effects on pay structure offered. Heterogeneity by firm mission. Heterogeneity by worker observables.
 
-* Kremer: Are there institutional innovations that reduce inefficient redistribution among cooperative members?
+* Do social preferences change our understanding of signalling/screening dynamics?
 
-* What is the interaction between cooperative firms (who might be egalitarian) and the intra-firm skill distribution of workers?
+* What is the value of structural estimation? Can we apply this type of calibration to the autonomy/control literature?
 
-* The theoretical effect of worker control on firm size is unclear. There is little/no empirical evidence.
+* Is there reciprocity in response to surprise changes in the marginal compensation (piece rate)? This would imply a higher effort elasticity than in a baseline where maybe the raise is not viewed as a gift exchange or it is expected.
 
-* Why wouldn't labor councils just collude against firm owners? How would they even overcome collective action problems?
+* Is the difference between expected/unexpected payments due to an income/substitution effect and not gift exchange?
 
-* How much of this intrinsic value elicitation by Bartling et al. is due to errors?
+* Does another difference have to do with signalling gratefulness? The Esteves study suggests so.
 
-* Can do a Bartling type elicitation to measure valuation of democratic control. Even in a setting where technocratic delegation is profitable, citizens may instrinsically value participation rights (Skill vs. Voice, Casey). If it's a control premium, then instrinsic value of democratic decisionmaking should be weakly less than Bartling et al. estimate
+* Are wage rigidities due to peer effects between workers? This is like the Kaur study.
 
-## Opportunities
-
-* Individual panel level of data from population census of 1983 and 1995 including Israeli citizens who answered extensive questionnaire. There is data on kibbutzim students.
-
-## Intellectual History of Organizational Behavior
-
-1. Under complete contracting, control rights don't matter for efficiency (Coase). Non-contractabilities and consequently moral hazard justifies some form of worker management.
-
-2. Management technology would affect productivity, firm size, etc. (Walker 1887, Leibenstein 1966, Lucas 1978).
-
-3. Why don't all firms adopt optimal management technologies? 
-
-	* They do and any differences stem from exogenous factors.
-	* Competition is not sufficient to select out poor-performing firms.
-	* Unaware of efficient technologies.
-	* It involves some fixed cost which is difficult to finance in incomplete markets. 
+* As in Sprenger/Niederle, gift exchange in consumption vs. money.

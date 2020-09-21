@@ -4,7 +4,17 @@ Literature on motivation, norms, and performance in the labor market
 
 * Increased monitoring results in crowding out of performance when relationship between principal and agent is personal [(Frey, 1993)](https://doi.org/10.1111/j.1465-7295.1993.tb00897.x).
 
+* (Besley and Ghatak 2005)
+
 * Social connections can drive behavior in the workplace: workers and managers internalize connections can drive behavior in the workplace: workers and managers internalize the effect of their effort on colleagues with whom they are socially connected. Moreover, social connections and monetary incentives interact, and the extent to which agents internalize the externality depends on the strength of monetary incentives (Bandiera et al. 2009).
+
+* Structural estimation to study optimal response to gift exchange by the firm. Under what conditions should we expect firms to provide gift exchange? Ie. when and what types of gifts are profitable? When the market wages are low as in a slack market, gifts may be profitable. One half of workers in the sample do not exhibit any kind of heterogeneity [(Bellemare and Shearer 2011)](https://doi.org/10.1111/j.1468-2354.2011.00652.x).
+
+* Attempt to reconcile different gift exchange experiments as a result of signalling, small samples, small wage increases, an effort ceilign, fatigue, selection of productive workers, repeated game effects, and peer effects. Workers did not reciprocate fixed wage raises but only with a piece rate as in the standard model. Workers who behaved prosocially in lab games did not do so in the field (Esteves-Sorenson 2015).
+
+* Seems like field experiments point to no gift exchange.
+
+* Field experiment shows that workers exert more effort when work is consequential to the employer but are insensitive to exact return. This was meant to test for the role of altruism. Little evidence that workers respond to unexpected shocks to wage. Likely because previous studies overestimated reciprocity and maybe it is more effectiev when given at first contact instead of later in an ongoing relationship. Design permits estimation of structural parameters. Calcualates a reciprocity statistic and compares with previous experiments.  [(DellaVigna et al. 2016)](https://www.nber.org/papers/w22043.pdf).
 
 ### Inequality and Wage Structures
 
@@ -37,6 +47,7 @@ Literature on motivation, norms, and performance in the labor market
 * Our data confirm the prediction that optimal monitoring depends non-monotonically on the interest alignment between managers and workers. Managers also show some preferences for control that seem to be driven by loss aversion. We also find mild evidence for hidden benefits and costs of control. However, behavioral biases have only limited effects on organizational outcomes (Domingues-Martinez et al. 2014).
 * Agents overvalue the instrumental utility of their decision rights (Sloof and von Siemens 2016). Subjects pay to make an uninformed decision and they pay more if the illusion of control is stronger.
 * Individuals are willing to forego pay to be able to decide another's payoff (Pikulina and Tergiman 2017). Separately identify social preferences and procedural utility.
+* Employers willingly delegate wage decisions to employees and employees. Payoffs are higher for everyone when employers delegate. See for literature review on autonomy. [(Charness et al. 2012)](https://www.jstor.org/stable/41724625).
 
 ### Moral Hazard and Adverse Selection
 
@@ -82,6 +93,12 @@ Literature on motivation, norms, and performance in the labor market
 * Individuals are neither patientnor consistent, group choices are both patient and highly consistent, and information exchange between participants helps groups converge to stable decisions (Denant-Boemont et al. 2017).
 
 ### Handbooks and Reviews
+
+* Behavioral Account of the Labor Market [(Fehr et al. 2009)](https://doi.org/10.1146/annurev.economics.050708.143217).
+
+* Role of fairness when labor suffers incomplete contracting (Fehr and Gachter 2001).
+
+* Theory shows and experiments confirm that, even if fairness concerns were to exert only weak effects in one-shot interactions, repeated interactions greatly magnify the relevance of such concerns on economic outcomes (Fehr et al. 2009).
 
 * Non-financial motivations to work (Ellingsen and Johanneson 2007).
 
