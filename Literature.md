@@ -1,8 +1,6 @@
-Literature on motivation, norms, and performance in the labor market
+Literature on motivation, norms, and performance in the labor market.
 
-### Incentives and Motivation
-
-#### Intrinsic motivation and meaning
+### Meaning and Intrinsic Motivation
 
 * Increased monitoring results in crowding out of performance when relationship between principal and agent is personal [(Frey, 1993)](https://doi.org/10.1111/j.1465-7295.1993.tb00897.x).
 
@@ -12,25 +10,45 @@ Literature on motivation, norms, and performance in the labor market
 
 * In an MTurk experiment, workers increased output quantity when work was found meaningful in a social sense and decreased quality when work was found to be made meaningless [(Chandler and Kapelner 2012)](https://arxiv.org/pdf/1210.0962.pdf).
 
+* Empirical evidence for Motivated Agents (Carpenter and Gong 2016).
+
 * People find meaning in work (Cassar and Meier 2018).
 
-#### Gift exchange
+### Gift Exchange
 
-* Seems like field experiments point to no gift exchange while there it is in the lab.
+* Seems like field experiments point to no gift exchange while there it is in the lab. Another important dimension is the use of real effort tasks, pioneered by Gneezy.
+
+* A heterogeneous population made up of egoists that maximize pecuniary payoofs and pro-social types. Higher wages may not always result in higher profits for the firms because pro-social types insist on getting at least half of the fficiency gains (Bolton and Ockenfels 2000).
+
+* Compares effort when given a penalty, a reward, or a noncontingent wage payment and finds that productivity is greatest with gift exchange. (Fehr and Gachter 2002).
+
+* Gift exchange game with possibility of long term relationships. Average wages and effort are higher in incomplete contracts with repeated interactions (Brown, Falk and Fehr 2004).
+
+* Gift exchange setup where firms can face a productivity shock. Adjusting wages downward after a negative shock will result in lower effort levels and be unprofitable for employers. An explanation for downward wage rigidity (Hannan 2005).
+
+* Observing reciprocity when worker types are unknown and firms expect positive correlation then even egoists will exhibit reciprocity to maintain high wage offers. Explains how reputational concerns can lead to positive wage effort correlations even among the self-interested (Healy 2007).
+
+* No effect on effort of wage increases and information about peer wages unless accompanied by information about firm surplus (Hennig-Schmidt et al. 2010).
 
 * Structural estimation to study optimal response to gift exchange by the firm. Under what conditions should we expect firms to provide gift exchange? Ie. when and what types of gifts are profitable? When the market wages are low as in a slack market, gifts may be profitable. One half of workers in the sample do not exhibit any kind of heterogeneity [(Bellemare and Shearer 2011)](https://doi.org/10.1111/j.1468-2354.2011.00652.x).
 
 * Field experiment measuring reciprocity for monetary and nonmonetary gifts. Nonmonetary gifts have a much stronger impact than monetary gifts of equivalent value even though workers prefer money. Hypothesize that workers are sensitive to the intention behind the gift [(Kube, Marechal, and Puppe 2012)](https://doi.org/10.1257/aer.102.4.1644).
 
-* Attempt to reconcile different gift exchange experiments as a result of signalling, small samples, small wage increases, an effort ceilign, fatigue, selection of productive workers, repeated game effects, and peer effects. Workers did not reciprocate fixed wage raises but only with a piece rate as in the standard model. Workers who behaved prosocially in lab games did not do so in the field (Esteves-Sorenson 2015).
+*  [(Cohn, Fehr, and Goette 2014)](https://doi.org/10.1287/mnsc.2014.1970).
 
-* Field experiment shows that workers exert more effort when work is consequential to the employer but are insensitive to exact return. This was meant to test for the role of altruism. Little evidence that workers respond to unexpected shocks to wage. Likely because previous studies overestimated reciprocity and maybe it is more effectiev when given at first contact instead of later in an ongoing relationship. Design permits estimation of structural parameters. Calcualates a reciprocity statistic and compares with previous experiments.  [(DellaVigna et al. 2016)](https://www.nber.org/papers/w22043.pdf).
+* Attempt to reconcile different gift exchange experiments as a result of signalling, small samples, small wage increases, an effort ceiling, fatigue, selection of productive workers, repeated game effects, and peer effects. Workers did not reciprocate fixed wage raises but only with a piece rate as in the standard model. Workers who behaved prosocially in lab games did not do so in the field. Strengthens Gneezy/List claim that gift exchange reciprocity attenuates due to moving reference points (Esteves-Sorenson 2015).
+
+* Field experiment shows that workers exert more effort when work is consequential to the employer but are insensitive to exact return. This was meant to test for the role of altruism. Little evidence that workers respond to unexpected shocks to wage. Likely because previous studies overestimated reciprocity and maybe it is more effectiev when given at first contact instead of later in an ongoing relationship. Design permits estimation of structural parameters. Calcualates a reciprocity statistic and compares with previous experiments [(DellaVigna et al. 2016)](https://www.nber.org/papers/w22043.pdf).
 
 * Large multi-treatment experiment on the effect of different incentives on real effort. Also expert forecasts. Comparison by way of structural parameters [(DellaVigna and Pope 2018)](https://doi.org/10.1093/restud/rdx033).
 
-* Survey of other-regarding preferences in the labor market [(Kagel and Cooper 2014)](https://www.asc.ohio-state.edu/kagel.4/HEE-Vol2/Other_regarding_all_11_14.pdf).
+* Survey of other-regarding preferences in the labor market with section on gift exchange [(Kagel and Cooper 2014)](https://www.asc.ohio-state.edu/kagel.4/HEE-Vol2/Other_regarding_all_11_14.pdf).
 
 ### Inequality and Wage Structures
+
+* Disadvantageous wage discrimination leads to lower efforts while advantageous does not increase efforts on average. Reactions are attributed to underlying intentions of discrimination rather than to payoff consequences (Gachter and Thoni 2009).
+
+* In worker pairs, cutting both wages caused a decrease in performance but when only one group member was cut it decreased by more than double. Workers witnessing partner wage cut displayed no change in productivity [(Cohn et al. 2014)](https://doi.org/10.1111/jeea.12079).
 
 * Admin data from Uruguay social security panel can rank workers on ability by looking at intra-firm wage distributions. Worker-managed firms have a more compressed compensation structure than conventional firms, and high-ability members are more likely than other members to exit (Burdin 2016).
 
@@ -48,17 +66,27 @@ Literature on motivation, norms, and performance in the labor market
 
 * When individuals are deciding where to live, they care about the position in the income distribution in their prospective location (Bottan and Perez-Truglia 2018).
 
+
 ### Autonomy
 
-* Agents reduce performance in a principal-agent game when given a minimum performance rule and is perceived as a signal of distrust (Falk and Kosfeld 2006). When control is exogenously imposed there is no control aversion. With control, the agents' reciprocal inclination is lower in a gift-exchange game.
+* Agents reduce performance in a principal-agent game when given a minimum performance rule and is perceived as a signal of distrust (Falk and Kosfeld 2006). When control is exogenously imposed there is no control aversion. With control, the agents' reciprocal inclination is lower in a gift-exchange game. Provides evidence that a breakdown of trust is the likely mechanism.
+
 * People are more likely to conform to policies (cooperation) when policy is chosen collectively, endogenously [(Dal Bo et al. 2010)](https://doi.org/10.1257/aer.100.5.2205).
+
 * Tests team production under no monitoring, central monitoring, and peer monitoring and workers prefer peer monitoring unless they cannot overcome the collective action problem (Grosse et al. 2011).
+
 * Responsibility attribution can be effectively shifted and, second, this can constitute a strong motive for the delegation of a decision right. (Bartling and Fischbacher 2012).
+
 * Principals retain control rights even when it is profitable to delegate (Fehr, Herz, and Wilkening 2013). Principals exhibit a disutility from being overruled by agents. Controlling parties overprovide effort without convergence to the equilibrium prediction. Cannot rule out ex post regret or ambiguity aversion.
+
 * People like to be agents. There is an intrinsic value to control rights [(Bartling et al. 2014)](https://doi.org/10.3982/ECTA11573). Takes the difference between an elicited value of delegation and elicited value of an investment as an incentive compatible measures of intrinsic value.
+
 * Our data confirm the prediction that optimal monitoring depends non-monotonically on the interest alignment between managers and workers. Managers also show some preferences for control that seem to be driven by loss aversion. We also find mild evidence for hidden benefits and costs of control. However, behavioral biases have only limited effects on organizational outcomes (Domingues-Martinez et al. 2014).
+
 * Agents overvalue the instrumental utility of their decision rights (Sloof and von Siemens 2016). Subjects pay to make an uninformed decision and they pay more if the illusion of control is stronger.
+
 * Individuals are willing to forego pay to be able to decide another's payoff (Pikulina and Tergiman 2017). Separately identify social preferences and procedural utility.
+
 * Employers willingly delegate wage decisions to employees and employees. Payoffs are higher for everyone when employers delegate. See for literature review on autonomy. [(Charness et al. 2012)](https://www.jstor.org/stable/41724625).
 
 ### Moral Hazard and Adverse Selection
