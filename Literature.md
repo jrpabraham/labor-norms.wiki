@@ -1,6 +1,8 @@
 Literature on motivation, norms, and performance in the labor market
 
-### Incentives and Monitoring
+### Incentives and Motivation
+
+#### Intrinsic motivation and meaning
 
 * Increased monitoring results in crowding out of performance when relationship between principal and agent is personal [(Frey, 1993)](https://doi.org/10.1111/j.1465-7295.1993.tb00897.x).
 
@@ -8,13 +10,25 @@ Literature on motivation, norms, and performance in the labor market
 
 * Social connections can drive behavior in the workplace: workers and managers internalize connections can drive behavior in the workplace: workers and managers internalize the effect of their effort on colleagues with whom they are socially connected. Moreover, social connections and monetary incentives interact, and the extent to which agents internalize the externality depends on the strength of monetary incentives (Bandiera et al. 2009).
 
+* In an MTurk experiment, workers increased output quantity when work was found meaningful in a social sense and decreased quality when work was found to be made meaningless [(Chandler and Kapelner 2012)](https://arxiv.org/pdf/1210.0962.pdf).
+
+* People find meaning in work (Cassar and Meier 2018).
+
+#### Gift exchange
+
+* Seems like field experiments point to no gift exchange while there it is in the lab.
+
 * Structural estimation to study optimal response to gift exchange by the firm. Under what conditions should we expect firms to provide gift exchange? Ie. when and what types of gifts are profitable? When the market wages are low as in a slack market, gifts may be profitable. One half of workers in the sample do not exhibit any kind of heterogeneity [(Bellemare and Shearer 2011)](https://doi.org/10.1111/j.1468-2354.2011.00652.x).
+
+* Field experiment measuring reciprocity for monetary and nonmonetary gifts. Nonmonetary gifts have a much stronger impact than monetary gifts of equivalent value even though workers prefer money. Hypothesize that workers are sensitive to the intention behind the gift [(Kube, Marechal, and Puppe 2012)](https://doi.org/10.1257/aer.102.4.1644).
 
 * Attempt to reconcile different gift exchange experiments as a result of signalling, small samples, small wage increases, an effort ceilign, fatigue, selection of productive workers, repeated game effects, and peer effects. Workers did not reciprocate fixed wage raises but only with a piece rate as in the standard model. Workers who behaved prosocially in lab games did not do so in the field (Esteves-Sorenson 2015).
 
-* Seems like field experiments point to no gift exchange.
-
 * Field experiment shows that workers exert more effort when work is consequential to the employer but are insensitive to exact return. This was meant to test for the role of altruism. Little evidence that workers respond to unexpected shocks to wage. Likely because previous studies overestimated reciprocity and maybe it is more effectiev when given at first contact instead of later in an ongoing relationship. Design permits estimation of structural parameters. Calcualates a reciprocity statistic and compares with previous experiments.  [(DellaVigna et al. 2016)](https://www.nber.org/papers/w22043.pdf).
+
+* Large multi-treatment experiment on the effect of different incentives on real effort. Also expert forecasts. Comparison by way of structural parameters [(DellaVigna and Pope 2018)](https://doi.org/10.1093/restud/rdx033).
+
+* Survey of other-regarding preferences in the labor market [(Kagel and Cooper 2014)](https://www.asc.ohio-state.edu/kagel.4/HEE-Vol2/Other_regarding_all_11_14.pdf).
 
 ### Inequality and Wage Structures
 
@@ -27,8 +41,6 @@ Literature on motivation, norms, and performance in the labor market
 * Introduces a conformist agent who behaves fairly if they perceive a corresponding social norm (Sliwka 2007). Principals possess superior information about type distribution and those who choose to trust agents send a signal to conformists that most agents are moral.
 
 * Handbook chapter on social norms in the labor market (Zimmerman and Gorges 2020).
-
-* People find meaning in work (Cassar and Meier 2018).
 
 * First, we document large misperceptions among the employees about the salaries of their managers and smaller but still significant misperceptions of the salaries of their peers. Second, we show that these perceptions have a significant causal effect on the employees’ own behavior. When they find out that their managers earn more than they thought, employees work harder on average. We provide evidence that these effects are consistent with career-concerns models. In contrast, employees work less hard when they find out that their peers earn more. We conclude by discussing implications for pay inequality and pay transparency (Cullen and Perez-Truglia 2018).
 

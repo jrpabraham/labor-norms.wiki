@@ -1,14 +1,20 @@
 ## Questions
 
-* Investigation of workplaces are important sources of risk sharing. 
+* Investigation of workplaces are important sources of risk sharing.
+
+* Four broad classes of theories: altruism, peer-effects (horizontal), reciprocity (vertical), delegation
+
+### On wage inequality
 
 * Do workers care about pay inequality when due to gender? Can worker reciprocity help ameliorate gender-based pay inequality?
 
 * Knowing that fairness and reciprocal concerns are active among workers, how does this change how we think about firm organization
 
+### On autonomy
+
 * Semco: people value setting their own schedules and salaries increases productivity and explained by motivation. Does that mean delegating wage decision helps too? As in cooperatives? Preferences for autonomy directly affect how we understand cooperatives/unions.
 
-* Four broad classes of theories: altruism, peer-effects, reciprocity, delegation
+### On incentives
 
 * The literature so far tells us that social preferences and incentives are substitutes (Besley and Ghatak). Do firms behave in such a way? Field experiment with randomized signals about hiring candidate altruism. Test for effects on pay structure offered. Heterogeneity by firm mission. Heterogeneity by worker observables.
 
@@ -24,4 +30,6 @@
 
 * Are wage rigidities due to peer effects between workers? This is like the Kaur study.
 
-* As in Sprenger/Niederle, gift exchange in consumption vs. money.
+* As in Sprenger/Niederle, gift exchange in consumption vs. money. Why is money problematic? In their case, payment reliability confounds risk preferences with present bias. Arbitrage arguments imply that chocies over monetary payments should only reveal subjects' borrowing and lending opportunities.
+
+* Has the repeated setting been studied? As in Allcott and Rogers, fruitful to examine the long run dynamics of incentives.
