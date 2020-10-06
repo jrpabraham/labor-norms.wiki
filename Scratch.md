@@ -8,7 +8,9 @@
 
 * Do workers care about pay inequality when due to gender? Can worker reciprocity help ameliorate gender-based pay inequality?
 
-* Knowing that fairness and reciprocal concerns are active among workers, how does this change how we think about firm organization
+* Knowing that fairness and reciprocal concerns are active among workers, how does this change how we think about firm organization.
+
+* What are the GE effects of pay transparency? Esp. on gender wage gap, skill premium.
 
 ### On autonomy
 
@@ -43,3 +45,5 @@
 * Studies that look at effort provision as an outcome rely on an incomplete contracts setting and non-contingent payment (maybe this is redundant).
 
 * What is it about pay inequality that is so aversive? 
+
+* How to seperately identify reference dependence from fairness considerations? How are these two concepts even related?

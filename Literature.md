@@ -46,11 +46,19 @@ Literature on motivation, norms, and performance in the labor market.
 
 ### Inequality and Wage Structures
 
-* Disadvantageous wage discrimination leads to lower efforts while advantageous does not increase efforts on average. Reactions are attributed to underlying intentions of discrimination rather than to payoff consequences (Gachter and Thoni 2009).
+* Disadvantageous wage discrimination leads to lower efforts while advantageous does not increase efforts on average. Reactions are attributed to underlying intentions of discrimination rather than to payoff consequences (Gachter and Thoni 2009)
+
+* UC workers with salaries below median report lower pay and job satisfaciton after being informed about income information of peers. More likely to look for a new job. Pay rank matters more than levels [(Card et al.)](https://www.aeaweb.org/articles?id=10.1257/aer.102.6.2981)...
 
 * In worker pairs, cutting both wages caused a decrease in performance but when only one group member was cut it decreased by more than double. Workers witnessing partner wage cut displayed no change in productivity [(Cohn et al. 2014)](https://doi.org/10.1111/jeea.12079).
 
+* Event-study on faculty salary disclosure laws in Canada finds that it reduced gender pay gap by 2 pp. due to higher female salaries. Primarily occurs in unionized universities [(Baker et al. 2014)](https://www.nber.org/papers/w25834).
+
+* Productivity peer effects in both the lab and the field [(Herbst and Mas 2015)](https://science.sciencemag.org/content/350/6260/545).
+
 * Admin data from Uruguay social security panel can rank workers on ability by looking at intra-firm wage distributions. Worker-managed firms have a more compressed compensation structure than conventional firms, and high-ability members are more likely than other members to exit (Burdin 2016).
+
+* Uses California policy change requiring municipal salaries tobe posted to show that transparency leads to 7 pct. compensation declines, 75 pct increse in quit rate, relative to managers in cities that had alraedy disclosed salaries. Evidence in favor of public inequality aversion [(Mas 2017)](https://doi.org/10.1086/693137).
 
 * Workers are willing to accept wage cuts but not when it can be observed by other workers [(Breza et al. 2017)](https://events.berkeley.edu/documents/user_uploads/Scabs.pdf). 
 
@@ -65,7 +73,6 @@ Literature on motivation, norms, and performance in the labor market.
 * We provide unique evidence of this phenomenon based on a field experiment with 755 employees at a multibillion-dollar corporation. We provide revealed-preference evidence that many employees are unwilling to reveal their salaries to coworkers and reluctant to ask coworkers about their salaries (Cullen and Perez-Truglia 2018).
 
 * When individuals are deciding where to live, they care about the position in the income distribution in their prospective location (Bottan and Perez-Truglia 2018).
-
 
 ### Autonomy
 
@@ -88,6 +95,12 @@ Literature on motivation, norms, and performance in the labor market.
 * Individuals are willing to forego pay to be able to decide another's payoff (Pikulina and Tergiman 2017). Separately identify social preferences and procedural utility.
 
 * Employers willingly delegate wage decisions to employees and employees. Payoffs are higher for everyone when employers delegate. See for literature review on autonomy. [(Charness et al. 2012)](https://www.jstor.org/stable/41724625).
+
+* Majority of current jobs have some non-traditional feature and is correlated with human capital. Can mostly be explained by job characteristics rather than worker preferences. Work flexibility does not lead to reductions in stress or interruptions (it's the opposite). No evidence that women are more likely to be in jobs with more flexibility. Nature of work has been pretty stable in recent history.  [(Mas and Pallais 2019)](https://scholar.harvard.edu/files/pallais/files/alternative_work_arrangements_01.pdf).
+
+* Discrete choice experiment from a national call center estimates no WTP for scheduling flexibility except for those at the tail. On average 20 pct. wage reduction to avoid a schedule set by employers on short notive and 8 pct. to work from home [(Mas and Pallais 2017)](https://doi.org/10.1257/aer.20161500).
+
+* Choice data over wage-hour bundles estimates the value of leisure [(Mas and Pallais 2019)](https://doi.org/10.1257/aeri.20180070).
 
 ### Moral Hazard and Adverse Selection
 
@@ -130,11 +143,14 @@ Literature on motivation, norms, and performance in the labor market.
 ### Self-Control
 
 * Comparison of collective and individual commitment technologies for dynamically inconsistent agents. First, welfare is highest under either full centralization or laissez-faire. Second, introducing collective action only on consumption decisions yields no commitment. Last, individuals’ relative preferences for commitment may reverse depending on whether future consumption decisions are centralized or not (Lizzeri and Yariv 2017).
+
 * Individuals are neither patientnor consistent, group choices are both patient and highly consistent, and information exchange between participants helps groups converge to stable decisions (Denant-Boemont et al. 2017).
+
+* Worker demands for inflexibility as a smoking gun for time inconsistency (Kaur 2015).
 
 ### Handbooks and Reviews
 
-* Behavioral Account of the Labor Market [(Fehr et al. 2009)](https://doi.org/10.1146/annurev.economics.050708.143217).
+* Behavioral Account of the Labor Market. Employment contracts are incomplete andrelational. Even if fiarness concerns were to exert only weak effects in one short interactions, repeated interactions greatly magnify the relevance of such concerns. Some labor market phenomena: market conditions affect incumbent workers not much, nominal wage rigidity, labor market conditions upon entry can have long lasting conditions on pay. [(Fehr et al. 2009)](https://doi.org/10.1146/annurev.economics.050708.143217).
 
 * Role of fairness when labor suffers incomplete contracting (Fehr and Gachter 2001).
 
